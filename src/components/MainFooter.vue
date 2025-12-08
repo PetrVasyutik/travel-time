@@ -37,10 +37,36 @@ import MainSocial from '@/components/MainSocial.vue';
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
+
+    @media (max-width: 1024px) {
+
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--layout-6);
+      grid-template-areas:
+        'copyright social'
+        'help explore';
+    }
   }
 
   &:deep(.site-navigation__link) {
     color: var(--color-text-secondary);
+  }
+
+  &__copyright {
+    grid-area: copyright;
+  }
+
+  &__social {
+    grid-area: social;
+  }
+
+  &__help {
+    grid-area: help;
+  }
+
+  &__explore {
+    grid-area: explore;
   }
 }
 </style>
