@@ -4,8 +4,9 @@
 $color-bg-primary: #ffffff;
 $color-bg-secondary: #ffffef;
 $color-text-primary: #56593d;
-$color-text-secondary: #ffffff;
+$color-text-secondary: #ffffef;
 $color-bg-img: #d1cfcf;
+$color-bg-footer: #717353;
 
 $font-text-primary:
   'Roboto',
@@ -56,6 +57,7 @@ $layout-section-small: 25px;
   --color-text-primary: #{$color-text-primary};
   --color-text-secondary: #{$color-text-secondary};
   --color-bg-img: #{$color-bg-img};
+  --color-bg-footer: #{$color-bg-footer};
 
   --font-text-primary: #{$font-text-primary};
   --font-text-secondary: #{$font-text-secondary};

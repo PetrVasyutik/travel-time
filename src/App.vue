@@ -31,8 +31,10 @@
           <main-carousel :images="images"/>
         </section>
       </main>
-      <footer class="footer"></footer>
     </div>
+    <footer class="main-footer">
+      <main-footer />
+    </footer>
   </div>
 
 </template>
@@ -45,6 +47,7 @@ import MiddleBanner from '@/components/MiddleBanner.vue'
 import MainPromo from '@/components/MainPromo.vue'
 import MainSignup from '@/components/MainSignup.vue'
 import MainCarousel from '@/components/MainCarousel.vue'
+import MainFooter from '@/components/MainFooter.vue';
 
 const promos = [
   {
