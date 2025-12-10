@@ -3,8 +3,8 @@
     <div class="middle-banner__image">
       <div class="middle-banner__img">
         <picture>
-          <source srcset="/images/img/essentials.webp 1x, /images/img/essentials@2x.webp 2x" type="image/webp">
-          <img src="/images/img/essentials.png" srcset="/images/img/essentials.png 1x, /images/img/essentials@2x.png 2x" width="1328" height="700" alt="Яблоки на тарелке и два стакана с янтарной жидкостью">
+          <source :srcset="`${essentialsWebp} 1x, ${essentialsWebp2x} 2x`" type="image/webp">
+          <img :src="essentialsSrc" :srcset="`${essentialsSrc} 1x, ${essentialsSrc2x} 2x`" width="1328" height="700" alt="Яблоки на тарелке и два стакана с янтарной жидкостью">
         </picture>
       </div>
     </div>
@@ -14,7 +14,14 @@
     </div>
   </div>
 </template>
-<script setup></script>
+<script setup>
+import { getImagePath } from '@/utils/imagePath';
+
+const essentialsSrc = getImagePath('/images/img/essentials.png');
+const essentialsSrc2x = getImagePath('/images/img/essentials@2x.png');
+const essentialsWebp = getImagePath('/images/img/essentials.webp');
+const essentialsWebp2x = getImagePath('/images/img/essentials@2x.webp');
+</script>
 <style scoped lang="scss">
 .middle-banner {
   width: 100%;

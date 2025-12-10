@@ -6,9 +6,12 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: process.env.GITHUB_REPOSITORY 
-    ? `/${process.env.GITHUB_REPOSITORY.split('/')[1]}/` 
-    : '/',
+  // eslint-disable-next-line no-undef
+  base: process.env.GITHUB_REPOSITORY
+    // eslint-disable-next-line no-undef
+    ? `/${process.env.GITHUB_REPOSITORY.split('/')[1]}/`
+    // eslint-disable-next-line no-undef
+    : process.env.BASE_URL || '/',
   plugins: [
     vue(),
     vueDevTools(),

@@ -13,31 +13,32 @@
 </template>
 <script setup>
 import BoardCard from '@/components/BoardCard.vue';
+import { getImagePath } from '@/utils/imagePath';
 
 const boards = [
   {
     id: 1,
     title: 'Maple Board - Short',
     price: '$98.00',
-    src: '/images/img/board1.png',
-    srcset: '/images/img/board1.png 1x, /images/img/board1@2x.png 2x',
-    webp: '/images/img/board1.webp 1x, /images/img/board1@2x.webp 2x',
+    src: getImagePath('/images/img/board1.png'),
+    srcset: `${getImagePath('/images/img/board1.png')} 1x, ${getImagePath('/images/img/board1@2x.png')} 2x`,
+    webp: `${getImagePath('/images/img/board1.webp')} 1x, ${getImagePath('/images/img/board1@2x.webp')} 2x`,
   },
   {
     id: 2,
     title: 'Maple Board - long',
     price: '$125.00',
-    src: '/images/img/board2.png',
-    srcset: '/images/img/board2.png 1x, /images/img/board2@2x.png 2x',
-    webp: '/images/img/board2.webp 1x, /images/img/board2@2x.webp 2x',
+    src: getImagePath('/images/img/board2.png'),
+    srcset: `${getImagePath('/images/img/board2.png')} 1x, ${getImagePath('/images/img/board2@2x.png')} 2x`,
+    webp: `${getImagePath('/images/img/board2.webp')} 1x, ${getImagePath('/images/img/board2@2x.webp')} 2x`,
   },
   {
-    id: 1,
+    id: 3,
     title: 'Maple Board - Short',
     price: '$98.00',
-    src: '/images/img/board1.png',
-    srcset: '/images/img/board1.png 1x, /images/img/board1@2x.png 2x',
-    webp: '/images/img/board1.webp 1x, /images/img/board1@2x.webp 2x',
+    src: getImagePath('/images/img/board1.png'),
+    srcset: `${getImagePath('/images/img/board1.png')} 1x, ${getImagePath('/images/img/board1@2x.png')} 2x`,
+    webp: `${getImagePath('/images/img/board1.webp')} 1x, ${getImagePath('/images/img/board1@2x.webp')} 2x`,
   },
 ];
 </script>

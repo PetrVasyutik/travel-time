@@ -3,8 +3,8 @@
     <div class="top-banner__image">
       <div class="top-banner__img">
         <picture>
-          <source srcset="/images/img/banner.webp 1x, /images/img/banner@2x.webp 2x" type="image/webp">
-          <img src="/images/img/banner.png" srcset="/images/img/banner.png 1x, /images/img/banner@2x.png 2x" width="1328" height="700" alt="Яблоки на тарелке и два стакана с янтарной жидкостью">
+          <source :srcset="`${bannerWebp} 1x, ${bannerWebp2x} 2x`" type="image/webp">
+          <img :src="bannerSrc" :srcset="`${bannerSrc} 1x, ${bannerSrc2x} 2x`" width="1328" height="700" alt="Яблоки на тарелке и два стакана с янтарной жидкостью">
         </picture>
       </div>
     </div>
@@ -15,7 +15,14 @@
     </div>
   </div>
 </template>
-<script setup></script>
+<script setup>
+import { getImagePath } from '@/utils/imagePath';
+
+const bannerSrc = getImagePath('/images/img/banner.png');
+const bannerSrc2x = getImagePath('/images/img/banner@2x.png');
+const bannerWebp = getImagePath('/images/img/banner.webp');
+const bannerWebp2x = getImagePath('/images/img/banner@2x.webp');
+</script>
 <style scoped lang="scss">
 .top-banner {
   width: 100%;
