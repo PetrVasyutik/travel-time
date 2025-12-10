@@ -51,13 +51,11 @@ import MainCarousel from '@/components/MainCarousel.vue'
 import MainFooter from '@/components/MainFooter.vue';
 import { getImagePath } from '@/utils/imagePath';
 
-const base = import.meta.env.BASE_URL;
-
 const promos = computed(() => [
   {
     id: 1,
     title: 'Our Design Story',
-    text: 'We believe in thoughtful, intentional living. So we promise not to clutter your cabinets with one-off pieces you'll rarely use. Our collection only includes items you'll reach for every day. Because mindful living should be simple, not stressful.',
+    text: "We believe in thoughtful, intentional living. So we promise not to clutter your cabinets with one-off pieces you'll rarely use. Our collection only includes items you'll reach for every day. Because mindful living should be simple, not stressful.",
     image: getImagePath('/images/img/story.png'),
     image2x: getImagePath('/images/img/story@2x.png'),
     imageWebp: getImagePath('/images/img/story.webp'),
@@ -67,7 +65,7 @@ const promos = computed(() => [
   {
     id: 2,
     title: 'Your Table Your Time',
-    text: 'Our modern lives keep us in constant motion. But what keeps us moving isn't always what moves us. Our time at the table is our pause button. Meals can become moments and moments can become memories. So grab a plate, pull up a seat, and stay a while',
+    text: "Our modern lives keep us in constant motion. But what keeps us moving isn't always what moves us. Our time at the table is our pause button. Meals can become moments and moments can become memories. So grab a plate, pull up a seat, and stay a while",
     image: getImagePath('/images/img/table.png'),
     image2x: getImagePath('/images/img/table@2x.png'),
     imageWebp: getImagePath('/images/img/table.webp'),
