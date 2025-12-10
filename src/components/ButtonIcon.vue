@@ -28,6 +28,7 @@ defineEmits(['click']);
 
     &:not(:disabled):hover,
     &:not(:disabled):focus {
+      will-change: transform;
       transform: scale(1.1);
     }
 

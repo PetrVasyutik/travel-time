@@ -4,7 +4,8 @@
       &copy; 2021 Kinn Home.
     </div>
     <p class="main-copyright__text">
-      Need to get in touch? Just email us at hello@kinnhome.co
+      Need to get in touch? Just email us at
+      <a class="main-copyright__link" href="mailto:hello@kinnhome.co">hello@kinnhome.co</a>
     </p>
   </div>
 </template>
@@ -37,6 +38,19 @@
     box-sizing: border-box;
     max-width: 307px;
     padding-right: var(--layout-12);
+  }
+
+  &__link {
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    display: inline-block;
+    transition: transform ease 0.3s;
+    transform-origin: center center;
+
+    &:hover {
+      will-change: transform;
+      transform: scale(1.05);
+    }
   }
 }
 </style>

@@ -79,6 +79,18 @@ const essentialsWebp2x = getImagePath('/images/img/essentials@2x.webp');
     text-align: center;
   }
 
+  @media (max-width: 1240px) {
+
+    &__subtitle {
+      font-size: 40px;
+      padding: 0 90px;
+    }
+
+    &__title {
+      margin-bottom: var(--layout-1);
+    }
+  }
+
   @media (max-width: 1024px) {
     &__description {
       top: 40px;
@@ -86,6 +98,7 @@ const essentialsWebp2x = getImagePath('/images/img/essentials@2x.webp');
 
     &__subtitle {
       font-size: 32px;
+      padding: 0 60px;
     }
 
     &__title {
@@ -95,17 +108,22 @@ const essentialsWebp2x = getImagePath('/images/img/essentials@2x.webp');
 
   @media (max-width: 768px) {
 
+    &__description {
+      top: 25px;
+    }
+
+    &__title {
+      font-size: 12px;
+    }
+
     &__subtitle {
-      font-size: 24px;
+      font-size: 18px;
       letter-spacing: 1.4px;
-      padding: 0 40px;
+      padding: 0 20px;
     }
   }
 
   @media (max-width: 480px) {
-    &__description {
-      top: 25px;
-    }
 
     &__subtitle {
       font-size: 14px;

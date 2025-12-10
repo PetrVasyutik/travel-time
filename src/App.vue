@@ -1,42 +1,40 @@
 <template>
-  <div class="wrapper">
-    <div class="container">
       <header class="header">
         <main-header />
       </header>
       <main class="main">
-        <section class="main-section main-section--large">
-          <top-banner />
-        </section>
-        <section class="main-section main-section--large">
-          <main-slogan />
-        </section>
-        <section class="main-section">
-          <main-board />
-        </section>
-        <section class="main-section">
-          <middle-banner />
-        </section>
-        <section
-          class="main-section"
-          v-for="promo in promos"
-          :key="promo.id"
-        >
-          <main-promo :promo="promo" />
-        </section>
-        <section class="main-section">
-          <main-signup />
-        </section>
-        <section class="main-section main-section--large">
-          <main-carousel :images="images"/>
-        </section>
+        <div class="container">
+          <section class="main-section main-section--large">
+            <top-banner />
+          </section>
+          <section class="main-section main-section--large">
+            <main-slogan />
+          </section>
+          <section class="main-section">
+            <main-board />
+          </section>
+          <section class="main-section">
+            <middle-banner />
+          </section>
+          <section
+            class="main-section"
+            v-for="promo in promos"
+            :key="promo.id"
+          >
+            <main-promo :promo="promo" />
+          </section>
+          <section class="main-section">
+            <main-signup />
+          </section>
+          <section class="main-section main-section--large">
+            <main-carousel :images="images"/>
+          </section>
+        </div>
       </main>
-    </div>
+
     <footer class="main-footer">
       <main-footer />
     </footer>
-  </div>
-
 </template>
 <script setup>
 import { computed } from 'vue';

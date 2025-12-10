@@ -50,6 +50,7 @@ const social = [
     &:hover {
 
       & svg {
+        will-change: transform;
         transform: scale(1.1);
       }
     }

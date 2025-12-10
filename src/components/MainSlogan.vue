@@ -56,6 +56,7 @@ import LeftArrowIcon from '@/components/icons/LeftArrowIcon.vue';
     transition: transform ease 0.3s;
 
     &:hover {
+      will-change: transform;
       transform: scale(1.05);
     }
   }

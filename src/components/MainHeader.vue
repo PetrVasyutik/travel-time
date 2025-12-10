@@ -171,17 +171,20 @@ onUnmounted(() => {
 
   .menu-enter-from {
     opacity: 0;
+    will-change: transform;
     transform: translateY(-20px) scale(0.95);
   }
 
   .menu-leave-to {
     opacity: 0;
+    will-change: transform;
     transform: translateY(-20px) scale(0.95);
   }
 
   .menu-enter-to,
   .menu-leave-from {
     opacity: 1;
+    will-change: transform;
     transform: translateY(0) scale(1);
   }
 

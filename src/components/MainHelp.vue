@@ -69,13 +69,15 @@ const help = [
   &__link {
     color: inherit;
     text-transform: uppercase;
-    display: flex;
+    display: inline-flex;
     align-items: flex-start;
     gap: var(--layout-1);
     letter-spacing: 1.58px;
     transition: transform ease 0.3s;
+    transform-origin: left center;
 
     &:hover {
+      will-change: transform;
       transform: scale(1.05);
     }
 

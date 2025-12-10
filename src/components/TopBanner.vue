@@ -67,10 +67,12 @@ const bannerWebp2x = getImagePath('/images/img/banner@2x.webp');
     text-transform: uppercase;
     letter-spacing: 1.8px;
     margin-bottom: var(--layout-2);
+    text-align: right;
   }
 
   &__title {
     margin-bottom: var(--layout-6);
+    text-align: right;
   }
 
   @media (max-width: 1024px) {

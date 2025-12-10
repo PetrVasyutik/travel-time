@@ -14,10 +14,10 @@
             @blur="validateEmail"
             @input="clearError"
           >
+          <div v-if="error" class="main-signup__error">{{ error }}</div>
         </div>
         <button type="submit" class="btn btn--primary">Subscribe</button>
       </form>
-      <div v-if="error" class="main-signup__error">{{ error }}</div>
     </div>
   </div>
 </template>
@@ -94,6 +94,7 @@ const handleSubmit = () => {
   &__input-wrapper {
     display: flex;
     flex-direction: column;
+    position: relative;
   }
 
   &__input {
@@ -127,11 +128,19 @@ const handleSubmit = () => {
   }
 
   &__error {
-    margin-top: 12px;
+    width: 100%;
     font-size: 14px;
     color: #d32f2f;
     text-align: center;
     min-height: 20px;
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    @media (max-width: 480px) {
+      font-size: 12px;
+    }
   }
 
   & .btn {
