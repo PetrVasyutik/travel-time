@@ -51,6 +51,7 @@ const { promo } = defineProps({
     gap: 32px;
     justify-content: space-between;
   }
+
   &__image-container {
     max-width: 57%;
     flex-basis: 57%;
@@ -112,6 +113,10 @@ const { promo } = defineProps({
   }
 
   @media (max-width: 1024px) {
+
+    &__description {
+      padding: var(--layout-10) var(--layout-10);
+    }
 
     &__title {
       font-size: 24px;
